@@ -38,7 +38,7 @@ once. They are then cached in `~/.m2`.
 ## 2. Get the code
  
 ```bash
-git clone https://github.com/<your-account>/buslink-<team>.git
+git clone https://github.com/andrew21-mch/buslink-demo-degree-project-ehist-phipt.git
 cd buslink-<team>
 ```
  
