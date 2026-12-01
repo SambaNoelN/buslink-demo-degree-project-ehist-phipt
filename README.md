@@ -39,7 +39,7 @@ once. They are then cached in `~/.m2`.
  
 ```bash
 git clone https://github.com/andrew21-mch/buslink-demo-degree-project-ehist-phipt.git
-cd buslink-<team>
+cd buslink-demo-degree-project-ehist-phipt
 ```
  
 Set your Git identity once per computer if you have not already:
